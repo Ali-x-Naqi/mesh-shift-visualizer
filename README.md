@@ -16,7 +16,7 @@ In parallel computing, a circular q-shift is a permutation operation where node 
 
 ## 🚀 Live Deployment
 
-**🔗 Live URL:** [INSERT DEPLOYMENT URL HERE]
+**🔗 Live URL:** [https://mesh-shift-visualizer-two.vercel.app/](https://mesh-shift-visualizer-two.vercel.app/)
 
 ## 🛠️ Setup & Run Locally
 
